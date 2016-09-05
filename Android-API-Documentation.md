@@ -39,7 +39,7 @@
   - None
 
 - request-data:
-  - signed_body: <hash>.{"id":"\<_uuid\>","experiments":"\<expirements\>"}
+  - signed_body: \<hash\>.{"id":"\<_uuid\>","experiments":"\<expirements\>"}
   - ig_sig_key_version: 4
 
 
