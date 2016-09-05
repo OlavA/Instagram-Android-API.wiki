@@ -39,7 +39,7 @@
   - None
 
 - request-data:
-  - signed_body: <hash>.{"id":"<_uuid>","experiments":"<expirements>"}
+  - signed_body: <hash>.{"id":"\<_uuid\>","experiments":"\<expirements\>"}
   - ig_sig_key_version: 4
 
 
@@ -62,12 +62,12 @@
   - accept-encoding: gzip, deflate
 
 - request-cookies:
-  - mid: <mid token>
-  - csrftoken: <csrftoken>
+  - mid: \<mid token\>
+  - csrftoken: \<csrftoken\>
 
 - request-parameters:
   - None
 
 - request-data:
-  - signed_body: <hash>.{"allow_contacts_sync": "true","phone_id":"<uuid>","_csrftoken":"<csrftoken>","username":"<username>","first_name":"<full name>","guid":"<uuid>","device_id":"android-<16 char hex>","email":"<email>","force_sign_up_code":"","waterfall_id":"<uuid>","qs_stamp":"","password":"<password>"}
+  - signed_body: \<hash\>.{"allow_contacts_sync": "true","phone_id":"\<uuid\>","_csrftoken":"\<csrftoken\>","username":"\<username\>","first_name":"\<full name\>","guid":"\<uuid\>","device_id":"android-\<16 char hex\>","email":"\<email\>","force_sign_up_code":"","waterfall_id":"\<uuid\>","qs_stamp":"","password":"\<password\>"}
   - ig_sig_key_version: 4
